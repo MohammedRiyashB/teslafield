@@ -47,7 +47,7 @@ jobs:
             -m 1 -T 5 -I -r render-api-zap.html -J render-api-zap.json
       - name: Upload passive scan reports
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: teslafield-public-security-baseline
           path: reports/
