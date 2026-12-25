@@ -20,7 +20,7 @@ jobs:
       - name: Checkout TESLAFIELD
         uses: actions/checkout@v4
       - name: Sync Image Space
-        uses: huggingface/hub-sync@v0.3.0
+        uses: huggingface/hub-sync@v0.4.0
         with:
           github_repo_id: ${{ github.repository }}
           huggingface_repo_id: Earthaioa/teslafield-image
@@ -36,7 +36,7 @@ jobs:
       - name: Checkout TESLAFIELD
         uses: actions/checkout@v4
       - name: Sync Video Space
-        uses: huggingface/hub-sync@v0.3.0
+        uses: huggingface/hub-sync@v0.4.0
         with:
           github_repo_id: ${{ github.repository }}
           huggingface_repo_id: Earthaioa/teslafield-video

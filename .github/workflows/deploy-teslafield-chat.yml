@@ -45,7 +45,7 @@ jobs:
           echo "Stable Qwen3-0.6B source and Docker Space configuration validated."
 
       - name: Deploy only the Chat Space
-        uses: huggingface/hub-sync@v0.3.0
+        uses: huggingface/hub-sync@v0.4.0
         with:
           github_repo_id: ${{ github.repository }}
           huggingface_repo_id: Earthaioa/EARTH_OS_V10_DOCKER

@@ -38,7 +38,7 @@ jobs:
       - name: Checkout TESLAFIELD
         uses: actions/checkout@v4
       - name: Sync Chat Engine
-        uses: huggingface/hub-sync@v0.3.0
+        uses: huggingface/hub-sync@v0.4.0
         with:
           github_repo_id: ${{ github.repository }}
           huggingface_repo_id: Earthaioa/EARTH_OS_V10_DOCKER
@@ -55,7 +55,7 @@ jobs:
       - name: Checkout TESLAFIELD
         uses: actions/checkout@v4
       - name: Sync Speech Engine
-        uses: huggingface/hub-sync@v0.3.0
+        uses: huggingface/hub-sync@v0.4.0
         with:
           github_repo_id: ${{ github.repository }}
           huggingface_repo_id: Earthaioa/OpenWhisper-Small
@@ -72,7 +72,7 @@ jobs:
       - name: Checkout TESLAFIELD
         uses: actions/checkout@v4
       - name: Sync Voice Engine
-        uses: huggingface/hub-sync@v0.3.0
+        uses: huggingface/hub-sync@v0.4.0
         with:
           github_repo_id: ${{ github.repository }}
           huggingface_repo_id: Earthaioa/Earthaioa-Kokoro-TTS
